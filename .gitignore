@@ -63,3 +63,5 @@ ui-debug.log
 logs.txt
 individual_designs/
 *.kilo
+
+/.revision-privada/
